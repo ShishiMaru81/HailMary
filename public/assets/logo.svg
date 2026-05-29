@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="ShushthoAI">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#00A651"/>
-      <stop offset="1" stop-color="#4BA3FF"/>
-    </linearGradient>
-  </defs>
-  <rect x="16" y="18" width="88" height="84" rx="18" fill="#ffffff" stroke="url(#g)" stroke-width="6"/>
-  <!-- Heart -->
-  <path d="M60 78c-14-9-26-18-26-32 0-7 5-12 12-12 6 0 10 3 14 8 4-5 8-8 14-8 7 0 12 5 12 12 0 14-12 23-26 32z" fill="#00A651"/>
-  <!-- Chip -->
-  <rect x="44" y="28" width="32" height="22" rx="6" fill="#EAF6FF" stroke="#4BA3FF" stroke-width="2"/>
-  <path d="M50 39h20" stroke="#4BA3FF" stroke-width="2" stroke-linecap="round"/>
-  <path d="M52 33v-6M60 33v-6M68 33v-6" stroke="#4BA3FF" stroke-width="2" stroke-linecap="round"/>
-  <path d="M52 50v6M60 50v6M68 50v6" stroke="#4BA3FF" stroke-width="2" stroke-linecap="round"/>
-</svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="ShushthoAI" role="img" viewBox="0 0 120 120"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#00A651"/><stop offset="1" stop-color="#4BA3FF"/></linearGradient></defs><rect width="88" height="84" x="16" y="18" fill="#fff" stroke="url(#g)" stroke-width="6" rx="18"/><path fill="#00A651" d="M60 78c-14-9-26-18-26-32 0-7 5-12 12-12 6 0 10 3 14 8 4-5 8-8 14-8 7 0 12 5 12 12 0 14-12 23-26 32z"/><rect width="32" height="22" x="44" y="28" fill="#EAF6FF" stroke="#4BA3FF" stroke-width="2" rx="6"/><path stroke="#4BA3FF" stroke-linecap="round" stroke-width="2" d="M50 39h20"/><path stroke="#4BA3FF" stroke-linecap="round" stroke-width="2" d="M52 33v-6M60 33v-6M68 33v-6"/><path stroke="#4BA3FF" stroke-linecap="round" stroke-width="2" d="M52 50v6M60 50v6M68 50v6"/></svg>
