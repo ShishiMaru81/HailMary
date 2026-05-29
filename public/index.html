@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#00A651" />
+    <title>ShushthoAI</title>
+    <meta name="description" content="ShushthoAI — Bangladesh-focused AI-powered healthcare equity platform" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <!-- Google Identity Services (for Google Sign-In) -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  </head>
+  <body>
+    <div id="offlineBanner" class="offline-banner hidden">Please check your internet connection</div>
+
+    <header class="topbar">
+      <a class="brand" href="/" data-link>
+        <img src="/assets/logo.svg" alt="ShushthoAI logo" class="brand__logo" />
+        <span class="brand__name">ShushthoAI</span>
+      </a>
+
+      <nav class="nav">
+        <a href="/#/hospital" data-link>Hospital</a>
+        <a href="/#/community" data-link>Community</a>
+        <a href="/#/consult" data-link>AI Doctor</a>
+        <a href="/#/pharmacy" data-link>Pharmacy</a>
+        <a href="/#/pet" data-link>Pet Care</a>
+        <a href="/#/nutrition" data-link>Nutrition</a>
+        <a href="/#/admin" data-link id="adminNav" class="hidden">Admin</a>
+        <a href="/#/doctor" data-link id="doctorNav" class="hidden">Doctor</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button id="langToggle" class="btn btn--ghost" type="button">বাংলা</button>
+        <button id="authBtn" class="btn btn--primary" type="button">Login</button>
+      </div>
+    </header>
+
+    <main id="app" class="app"></main>
+
+    <footer class="footer">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__title">ShushthoAI</div>
+          <div class="footer__text">সুস্থ থাকুন, সঠিক দামে</div>
+        </div>
+        <div class="footer__links">
+          <a href="/#/about" data-link>About</a>
+          <a href="/#/contact" data-link>Contact</a>
+          <a href="/#/privacy" data-link>Privacy</a>
+          <a href="/#/terms" data-link>Terms</a>
+        </div>
+      </div>
+      <div class="footer__small">© <span id="year"></span> ShushthoAI</div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="modalRoot" class="modal-root hidden"></div>
+
+    <script src="/js/config.js"></script>
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
